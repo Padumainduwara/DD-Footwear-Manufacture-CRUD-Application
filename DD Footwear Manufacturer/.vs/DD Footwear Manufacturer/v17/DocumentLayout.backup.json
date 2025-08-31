@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA89D77-C35B-4B72-8008-F092460A9E94}|DD Footwear Manufacturer\\DD Footwear Manufacturer.csproj|d:\\projects\\dd footwear manufacture crud application\\dd footwear manufacturer\\dd footwear manufacturer\\product.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AA89D77-C35B-4B72-8008-F092460A9E94}|DD Footwear Manufacturer\\DD Footwear Manufacturer.csproj|solutionrelative:dd footwear manufacturer\\product.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA89D77-C35B-4B72-8008-F092460A9E94}|DD Footwear Manufacturer\\DD Footwear Manufacturer.csproj|D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\dd footwear manufacturer\\product.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9AA89D77-C35B-4B72-8008-F092460A9E94}|DD Footwear Manufacturer\\DD Footwear Manufacturer.csproj|solutionrelative:dd footwear manufacturer\\product.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA89D77-C35B-4B72-8008-F092460A9E94}|DD Footwear Manufacturer\\DD Footwear Manufacturer.csproj|D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\dd footwear manufacturer\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9AA89D77-C35B-4B72-8008-F092460A9E94}|DD Footwear Manufacturer\\DD Footwear Manufacturer.csproj|solutionrelative:dd footwear manufacturer\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\DD Footwear Manufacturer\\Register.aspx",
+              "RelativeDocumentMoniker": "DD Footwear Manufacturer\\Register.aspx",
+              "ToolTip": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\DD Footwear Manufacturer\\Register.aspx",
+              "RelativeToolTip": "DD Footwear Manufacturer\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2025-01-17T03:14:28.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.aspx.cs",
+              "DocumentMoniker": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\DD Footwear Manufacturer\\Product.aspx.cs",
+              "RelativeDocumentMoniker": "DD Footwear Manufacturer\\Product.aspx.cs",
+              "ToolTip": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\DD Footwear Manufacturer\\Product.aspx.cs",
+              "RelativeToolTip": "DD Footwear Manufacturer\\Product.aspx.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwD8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T03:14:29.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.aspx",
+              "DocumentMoniker": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\DD Footwear Manufacturer\\Product.aspx",
+              "RelativeDocumentMoniker": "DD Footwear Manufacturer\\Product.aspx",
+              "ToolTip": "D:\\Projects\\DD Footwear Manufacture CRUD Application\\DD Footwear Manufacturer\\DD Footwear Manufacturer\\Product.aspx",
+              "RelativeToolTip": "DD Footwear Manufacturer\\Product.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2025-01-17T03:14:29.336Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
